@@ -76,6 +76,7 @@ const PORT = 3001
 //PONEMOS A ESCUCHAR NUESTRA APP
 app.listen(PORT, () => {
     console.log(`Escuchando en http://localhost:${PORT}`);
-
+    // console.log(`Escuchando en http://localhost:${}`);
+    
 })
 
